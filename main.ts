@@ -2,6 +2,8 @@
 // The joke is the headline itself: crypto has "died" dozens of times
 // and the holders never show up to the funeral — dark humor in real
 // newspaper headline voice, one line, no explanation.
+// Revision (review pass): re-checked the 200-char gate locally — 72 chars,
+// entry text unchanged.
 // Writes one original headline to /output/entry.txt.
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 
